@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-labelledby="t d">
   <title id="t">Ayrames Teodósio, Full-Stack Developer</title>
-  <desc id="d">Desenvolvedor full-stack com TypeScript, React e Next.js, estudando Ruby on Rails. Base no Brasil (GMT-3), aberto a oportunidades.</desc>
+  <desc id="d">Desenvolvedor full-stack com TypeScript, React, Next.js e Ruby on Rails. Base no Brasil (GMT-3), aberto a oportunidades.</desc>
   <style>
     .t{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
     .m{font-family:'Consolas','Courier New',monospace}
@@ -20,7 +20,7 @@
   <text class="t" x="52" y="64" font-size="11" font-weight="600" letter-spacing="2.6" fill="#5EA0FF" textLength="192" lengthAdjust="spacing">FULL-STACK DEVELOPER</text>
   <text class="t" x="52" y="128" font-size="54" font-weight="600" fill="#FFFFFF" textLength="440" lengthAdjust="spacingAndGlyphs">Ayrames Teodósio</text>
   <text class="t" x="52" y="162" font-size="20" fill="#FFFFFF" textLength="266" lengthAdjust="spacingAndGlyphs">Do pixel ao banco de dados.</text>
-  <text class="t" x="52" y="188" font-size="14" fill="#A8A8B3" textLength="372" lengthAdjust="spacingAndGlyphs">TypeScript, React e Next.js. Estudando Ruby on Rails.</text>
+  <text class="t" x="52" y="188" font-size="14" fill="#A8A8B3" textLength="296" lengthAdjust="spacingAndGlyphs">TypeScript, React, Next.js e Ruby on Rails.</text>
 
   <!-- Coluna direita: bloco de cronometragem (x 528 a 828) -->
   <g stroke="#2A2A33" stroke-width="1">
@@ -33,7 +33,7 @@
   <g class="t" font-size="9" letter-spacing="1.6" fill="#A8A8B3">
     <text x="528" y="77">BASE</text>
     <text x="528" y="111">FOCO</text>
-    <text x="528" y="145">ESTUDANDO</text>
+    <text x="528" y="145">BACK-END</text>
     <text x="528" y="179">STATUS</text>
   </g>
   <g class="m" font-size="11" fill="#FFFFFF">
